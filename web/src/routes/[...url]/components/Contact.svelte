@@ -51,6 +51,16 @@
           <span> {$language === 'en' ? 'Closed on public holidays' : 'Tijekom državnih praznika i blagdana ne radimo'} </span>
         </div>
       </div>
+      <div class="contact-links">
+        <span class="span-label font-bold">{$language === 'en' ? 'NOTICE OF WORKING HOURS FOR THE DNA LABORATORY:' : 'OBAVIJEST O RADNOM VREMENU DNA LABORATORIJA:'}</span>
+        <span>
+            {
+              $language === 'en' ?
+                'The DNA laboratory will be closed from 28 December 2026 to 03 January 2027, and no samples will be accepted for analysis during this period. From 04 January 2027, the laboratory will operate according to its standard working hours.' :
+                'DNA laboratorij neće raditi u periodu od 28. prosinca 2026. do 03. siječnja 2027. te se u tom periodu neće zaprimati uzorci za analize. Od 04. siječnja 2027. laboratorij će raditi prema standardnom radnom vremenu.'
+            }
+          </span>
+      </div>
     </div>
   </div>
   <div class="gc-12 contact-section spacer">
